@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-19)
+## Unreleased (2026-12-30)
 
 <section class="bug-fixes">
 
 ### Bug Fixes
 
+-   [`f320edb`](https://github.com/stdlib-js/stdlib/commit/f320edb7a60bccb991b25027fd8af70e9d25909a) - widen `seed`/`state` types [(#12568)](https://github.com/stdlib-js/stdlib/pull/12568)
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108)
 -   [`59fcfed`](https://github.com/stdlib-js/stdlib/commit/59fcfed7316f0575738c6e72c62863754138e95d) - add missing method [(#14943)](https://github.com/stdlib-js/stdlib/pull/14943)
 
@@ -23,6 +24,10 @@
 
 <details>
 
+-   [`f320edb`](https://github.com/stdlib-js/stdlib/commit/f320edb7a60bccb991b25027fd8af70e9d25909a) - **fix:** widen `seed`/`state` types [(#12568)](https://github.com/stdlib-js/stdlib/pull/12568) _(by Philipp Burckhardt)_
+-   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
+-   [`0cdf981`](https://github.com/stdlib-js/stdlib/commit/0cdf981c4586930e052990437fe8ecf8bce3c498) - **chore:** add keywords [(#13095)](https://github.com/stdlib-js/stdlib/pull/13095) _(by Philipp Burckhardt)_
+-   [`232288f`](https://github.com/stdlib-js/stdlib/commit/232288fede756ba6d545960d5bcbd16271b63073) - **refactor:** use `constants/float64/nan` in `random/base/uniform` [(#16791)](https://github.com/stdlib-js/stdlib/pull/16791) _(by Chirag Anand)_
 -   [`7cf5642`](https://github.com/stdlib-js/stdlib/commit/7cf56423a8fe3e959bd334981a00f8428d086127) - **chore:** clean-up [(#16491)](https://github.com/stdlib-js/stdlib/pull/16491) _(by Philipp Burckhardt)_
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - **fix:** clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108) _(by Philipp Burckhardt)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
@@ -80,10 +85,11 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
 -   Athan Reines
+-   Chirag Anand
 -   Karan Anand
 -   Philipp Burckhardt
 -   Shubham
